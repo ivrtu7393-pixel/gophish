@@ -1,5 +1,9 @@
 app = "gophish-idgkuw"
 primary_region = "iad"
+[[vm]]
+  memory = '1gb'
+  cpu_kind = 'shared'
+  cpus = 1
 
 [build]
   image = "gophish/gophish:latest"
